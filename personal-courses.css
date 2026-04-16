@@ -180,7 +180,7 @@ body {
     display: flex;
     flex-flow: column wrap;
     align-items: center;
-    margin: 50px 200px;
+    margin: 50px auto;
     height: 50%;
     min-height: 500px;
     justify-content: space-between;
